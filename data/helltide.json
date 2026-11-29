@@ -1,27 +1,25 @@
 {
   "helltide": {
-    "endTime": "2026-11-29T13:55:00.000Z",
-    "id": 1795957200,
-    "startTime": "2026-11-29T13:00:00.000Z",
-    "zone": "kehjistan",
+    "endTime": "2026-11-29T21:55:00.000Z",
+    "id": 1795986000,
+    "startTime": "2026-11-29T21:00:00.000Z",
+    "zone": "scosglen",
     "chests": [
-      "Forgotten Coastline (S)",
-      "Amber Sands",
-      "Scorching Dunes (E)"
+      "Abandoned Coast",
+      "Tur Dulra"
     ]
   },
   "world_boss": {
-    "boss": "Ashava",
-    "id": 1795964400,
-    "nahantuBoss": "Avarice",
-    "nextTime": "2026-11-29T18:30:00.000Z",
-    "startTime": "2026-11-29T15:00:00.000Z",
+    "boss": "Azmodan",
+    "id": 1795989600,
+    "nextTime": "2026-11-30T01:30:00.000Z",
+    "startTime": "2026-11-29T22:00:00.000Z",
     "zone": [
       {
-        "boss": "Ashava",
-        "id": "scosglen",
+        "boss": "Azmodan",
+        "id": "dry_steppes",
         "isWhisper": false,
-        "name": "Scosglen"
+        "name": "Dry Steppes"
       },
       {
         "boss": "Avarice",
@@ -32,21 +30,21 @@
     ]
   },
   "legion": {
-    "id": 1795957200,
-    "nextTime": "2026-11-29T13:25:00.000Z",
-    "startTime": "2026-11-29T13:00:00.000Z"
+    "id": 1795987200,
+    "nextTime": "2026-11-29T21:45:00.000Z",
+    "startTime": "2026-11-29T21:20:00.000Z"
   },
   "upcoming": {
     "world_boss": [
       {
-        "startTime": "2026-11-29T15:00:00.000Z",
-        "boss": "Ashava",
+        "startTime": "2026-11-29T22:00:00.000Z",
+        "boss": "Azmodan",
         "zone": [
           {
-            "boss": "Ashava",
-            "id": "scosglen",
+            "boss": "Azmodan",
+            "id": "dry_steppes",
             "isWhisper": false,
-            "name": "Scosglen"
+            "name": "Dry Steppes"
           },
           {
             "boss": "Avarice",
@@ -57,34 +55,34 @@
         ]
       },
       {
-        "startTime": "2026-11-29T18:30:00.000Z"
+        "startTime": "2026-11-30T01:30:00.000Z"
       },
       {
-        "startTime": "2026-11-29T22:00:00.000Z"
+        "startTime": "2026-11-30T05:00:00.000Z"
       }
     ],
     "helltide": [
       {
-        "startTime": "2026-11-29T13:00:00.000Z"
+        "startTime": "2026-11-29T22:00:00.000Z"
       },
       {
-        "startTime": "2026-11-29T14:00:00.000Z"
+        "startTime": "2026-11-29T23:00:00.000Z"
       },
       {
-        "startTime": "2026-11-29T15:00:00.000Z"
+        "startTime": "2026-11-30T00:00:00.000Z"
       }
     ],
     "legion": [
       {
-        "startTime": "2026-11-29T13:00:00.000Z"
+        "startTime": "2026-11-29T21:20:00.000Z"
       },
       {
-        "startTime": "2026-11-29T13:25:00.000Z"
+        "startTime": "2026-11-29T21:45:00.000Z"
       },
       {
-        "startTime": "2026-11-29T13:50:00.000Z"
+        "startTime": "2026-11-29T22:10:00.000Z"
       }
     ]
   },
-  "fetchedAt": "2026-11-29T12:59:34.147Z"
+  "fetchedAt": "2026-11-29T21:11:04.515Z"
 }
