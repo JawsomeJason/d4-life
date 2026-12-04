@@ -1,89 +1,90 @@
 {
   "helltide": {
-    "endTime": "2026-12-04T09:55:00.000Z",
-    "id": 1796374800,
-    "startTime": "2026-12-04T09:00:00.000Z",
-    "zone": "hawezar",
+    "endTime": "2026-12-04T18:55:00.000Z",
+    "id": 1796407200,
+    "startTime": "2026-12-04T18:00:00.000Z",
+    "zone": "kehjistan",
     "chests": [
-      "Intruder's Claim",
-      "Devouring Moon"
+      "Scorching Dunes (NW)",
+      "Forgotten Coastline",
+      "Amber Sands"
     ]
   },
   "world_boss": {
-    "boss": "Wandering Death",
-    "id": 1796380200,
-    "nextTime": "2026-12-04T14:00:00.000Z",
-    "startTime": "2026-12-04T10:30:00.000Z",
+    "boss": "Avarice",
+    "id": 1796418000,
+    "nahantuBoss": "Avarice",
+    "nextTime": "2026-12-05T00:30:00.000Z",
+    "startTime": "2026-12-04T21:00:00.000Z",
     "zone": [
       {
-        "boss": "Wandering Death",
-        "id": "dry_steppes",
+        "boss": "Avarice",
+        "id": "fractured_peaks",
         "isWhisper": false,
-        "name": "Dry Steppes"
+        "name": "Fractured Peaks"
       },
       {
-        "boss": "Azmodan",
-        "id": "dry_steppes",
+        "boss": "Avarice",
+        "id": "nahantu",
         "isWhisper": false,
-        "name": "Dry Steppes"
+        "name": "Nahantu"
       }
     ]
   },
   "legion": {
-    "id": 1796375700,
-    "nextTime": "2026-12-04T09:40:00.000Z",
-    "startTime": "2026-12-04T09:15:00.000Z",
-    "zoneWindow": true
+    "id": 1796407200,
+    "nextTime": "2026-12-04T18:25:00.000Z",
+    "startTime": "2026-12-04T18:00:00.000Z"
   },
   "upcoming": {
     "world_boss": [
       {
-        "startTime": "2026-12-04T10:30:00.000Z",
-        "boss": "Wandering Death",
+        "startTime": "2026-12-04T21:00:00.000Z",
+        "boss": "Avarice",
         "zone": [
           {
-            "boss": "Wandering Death",
-            "id": "dry_steppes",
+            "boss": "Avarice",
+            "id": "fractured_peaks",
             "isWhisper": false,
-            "name": "Dry Steppes"
+            "name": "Fractured Peaks"
           },
           {
-            "boss": "Azmodan",
-            "id": "dry_steppes",
+            "boss": "Avarice",
+            "id": "nahantu",
             "isWhisper": false,
-            "name": "Dry Steppes"
+            "name": "Nahantu"
           }
         ]
       },
       {
-        "startTime": "2026-12-04T14:00:00.000Z"
+        "startTime": "2026-12-05T00:30:00.000Z"
       },
       {
-        "startTime": "2026-12-04T17:30:00.000Z"
+        "startTime": "2026-12-05T04:00:00.000Z"
       }
     ],
     "helltide": [
       {
-        "startTime": "2026-12-04T10:00:00.000Z"
+        "startTime": "2026-12-04T19:00:00.000Z"
       },
       {
-        "startTime": "2026-12-04T11:00:00.000Z"
+        "startTime": "2026-12-04T20:00:00.000Z"
       },
       {
-        "startTime": "2026-12-04T12:00:00.000Z"
+        "startTime": "2026-12-04T21:00:00.000Z"
       }
     ],
     "legion": [
       {
-        "startTime": "2026-12-04T09:15:00.000Z"
+        "startTime": "2026-12-04T18:00:00.000Z"
       },
       {
-        "startTime": "2026-12-04T09:40:00.000Z"
+        "startTime": "2026-12-04T18:25:00.000Z"
       },
       {
-        "startTime": "2026-12-04T10:05:00.000Z"
+        "startTime": "2026-12-04T18:50:00.000Z"
       }
     ]
   },
-  "fetchedAt": "2026-12-04T09:14:56.703Z"
+  "fetchedAt": "2026-12-04T18:00:47.282Z"
 }
