@@ -1,88 +1,88 @@
 {
   "helltide": {
-    "endTime": "2026-12-09T07:55:00.000Z",
-    "id": 1796799600,
-    "startTime": "2026-12-09T07:00:00.000Z",
+    "endTime": "2026-12-09T22:55:00.000Z",
+    "id": 1796853600,
+    "startTime": "2026-12-09T22:00:00.000Z",
     "zone": "dry_steppes",
     "chests": [
-      "Crucible of Cinder",
-      "Galtmaa Bushland"
+      "Wayfarer's Folly",
+      "Desolation's Reach"
     ]
   },
   "world_boss": {
-    "boss": "Ashava",
-    "id": 1796808600,
-    "nextTime": "2026-12-09T13:00:00.000Z",
-    "startTime": "2026-12-09T09:30:00.000Z",
+    "boss": "Wandering Death",
+    "id": 1796859000,
+    "nextTime": "2026-12-10T03:00:00.000Z",
+    "startTime": "2026-12-09T23:30:00.000Z",
     "zone": [
       {
-        "boss": "Ashava",
+        "boss": "Wandering Death",
         "id": "scosglen",
         "isWhisper": false,
         "name": "Scosglen"
       },
       {
-        "boss": "Wandering Death",
-        "id": "fractured_peaks",
+        "boss": "Ashava",
+        "id": "kehjistan",
         "isWhisper": false,
-        "name": "Fractured Peaks"
+        "name": "Kehjistan"
       }
     ]
   },
   "legion": {
-    "id": 1796803200,
-    "nextTime": "2026-12-09T08:25:00.000Z",
-    "startTime": "2026-12-09T08:00:00.000Z"
+    "id": 1796857200,
+    "nextTime": "2026-12-09T23:25:00.000Z",
+    "startTime": "2026-12-09T23:00:00.000Z"
   },
   "upcoming": {
     "world_boss": [
       {
-        "startTime": "2026-12-09T09:30:00.000Z",
-        "boss": "Ashava",
+        "startTime": "2026-12-09T23:30:00.000Z",
+        "boss": "Wandering Death",
         "zone": [
           {
-            "boss": "Ashava",
+            "boss": "Wandering Death",
             "id": "scosglen",
             "isWhisper": false,
             "name": "Scosglen"
           },
           {
-            "boss": "Wandering Death",
-            "id": "fractured_peaks",
+            "boss": "Ashava",
+            "id": "kehjistan",
             "isWhisper": false,
-            "name": "Fractured Peaks"
+            "name": "Kehjistan"
           }
         ]
       },
       {
-        "startTime": "2026-12-09T13:00:00.000Z"
+        "startTime": "2026-12-10T03:00:00.000Z"
       },
       {
-        "startTime": "2026-12-09T16:30:00.000Z"
+        "startTime": "2026-12-10T06:30:00.000Z"
       }
     ],
     "helltide": [
       {
-        "startTime": "2026-12-09T08:00:00.000Z"
+        "startTime": "2026-12-09T23:00:00.000Z"
       },
       {
-        "startTime": "2026-12-09T09:00:00.000Z"
+        "startTime": "2026-12-10T00:00:00.000Z"
       },
       {
-        "startTime": "2026-12-09T10:00:00.000Z"
+        "startTime": "2026-12-10T01:00:00.000Z"
       }
     ],
     "legion": [
       {
-        "startTime": "2026-12-09T08:00:00.000Z"
+        "startTime": "2026-12-09T23:00:00.000Z"
       },
       {
-        "startTime": "2026-12-09T08:25:00.000Z"
+        "startTime": "2026-12-09T23:25:00.000Z"
       },
       {
-        "startTime": "2026-12-09T08:50:00.000Z"
+        "startTime": "2026-12-09T23:50:00.000Z"
       }
     ]
   },
-  "fetchedAt": "2026-12-09T07:54:20.856Z"
+  "fetchedAt": "2026-12-09T22:53:06.725Z"
 }
