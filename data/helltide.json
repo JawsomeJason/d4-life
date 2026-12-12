@@ -1,91 +1,89 @@
 {
   "helltide": {
-    "endTime": "2026-12-11T20:55:00.000Z",
-    "id": 1797019200,
-    "startTime": "2026-12-11T20:00:00.000Z",
-    "zone": "kehjistan",
+    "endTime": "2026-12-12T10:55:00.000Z",
+    "id": 1797069600,
+    "startTime": "2026-12-12T10:00:00.000Z",
+    "zone": "dry_steppes",
     "chests": [
-      "Scorching Dunes (SW)",
-      "Amber Sands",
-      "Forgotten Coastline"
+      "Wayfarer's Folly",
+      "Desolation's Reach"
     ]
   },
   "world_boss": {
-    "boss": "Azmodan",
-    "id": 1797022800,
-    "nextTime": "2026-12-12T00:30:00.000Z",
+    "boss": "Avarice",
+    "id": 1797073200,
+    "nextTime": "2026-12-12T14:30:00.000Z",
     "skovosBoss": "Avarice",
-    "startTime": "2026-12-11T21:00:00.000Z",
+    "startTime": "2026-12-12T11:00:00.000Z",
     "zone": [
-      {
-        "boss": "Azmodan",
-        "id": "fractured_peaks",
-        "isWhisper": false,
-        "name": "Fractured Peaks"
-      },
       {
         "boss": "Avarice",
         "id": "skovos",
         "isWhisper": false,
         "name": "Skovos"
+      },
+      {
+        "boss": "Avarice",
+        "id": "kehjistan",
+        "isWhisper": false,
+        "name": "Kehjistan"
       }
     ]
   },
   "legion": {
-    "id": 1797020700,
-    "nextTime": "2026-12-11T20:50:00.000Z",
-    "startTime": "2026-12-11T20:25:00.000Z",
-    "zoneWindow": true
+    "id": 1797073200,
+    "nextTime": "2026-12-12T11:25:00.000Z",
+    "startTime": "2026-12-12T11:00:00.000Z"
   },
   "upcoming": {
     "world_boss": [
       {
-        "startTime": "2026-12-11T21:00:00.000Z",
-        "boss": "Azmodan",
+        "startTime": "2026-12-12T11:00:00.000Z",
+        "boss": "Avarice",
         "zone": [
-          {
-            "boss": "Azmodan",
-            "id": "fractured_peaks",
-            "isWhisper": false,
-            "name": "Fractured Peaks"
-          },
           {
             "boss": "Avarice",
             "id": "skovos",
             "isWhisper": false,
             "name": "Skovos"
+          },
+          {
+            "boss": "Avarice",
+            "id": "kehjistan",
+            "isWhisper": false,
+            "name": "Kehjistan"
           }
         ]
       },
       {
-        "startTime": "2026-12-12T00:30:00.000Z"
+        "startTime": "2026-12-12T14:30:00.000Z"
       },
       {
-        "startTime": "2026-12-12T04:00:00.000Z"
+        "startTime": "2026-12-12T18:00:00.000Z"
       }
     ],
     "helltide": [
       {
-        "startTime": "2026-12-11T21:00:00.000Z"
+        "startTime": "2026-12-12T11:00:00.000Z"
       },
       {
-        "startTime": "2026-12-11T22:00:00.000Z"
+        "startTime": "2026-12-12T12:00:00.000Z"
       },
       {
-        "startTime": "2026-12-11T23:00:00.000Z"
+        "startTime": "2026-12-12T13:00:00.000Z"
       }
     ],
     "legion": [
       {
-        "startTime": "2026-12-11T20:25:00.000Z"
+        "startTime": "2026-12-12T10:35:00.000Z"
       },
       {
-        "startTime": "2026-12-11T20:50:00.000Z"
+        "startTime": "2026-12-12T11:00:00.000Z"
       },
       {
-        "startTime": "2026-12-11T21:15:00.000Z"
+        "startTime": "2026-12-12T11:25:00.000Z"
       }
     ]
   },
-  "fetchedAt": "2026-12-11T20:21:57.399Z"
+  "fetchedAt": "2026-12-12T10:36:17.629Z"
 }
