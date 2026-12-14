@@ -1,88 +1,88 @@
 {
   "helltide": {
-    "endTime": "2026-12-13T16:55:00.000Z",
-    "id": 1797177600,
-    "startTime": "2026-12-13T16:00:00.000Z",
-    "zone": "dry_steppes",
+    "endTime": "2026-12-14T06:55:00.000Z",
+    "id": 1797228000,
+    "startTime": "2026-12-14T06:00:00.000Z",
+    "zone": "scosglen",
     "chests": [
-      "Wayfarer's Folly",
-      "Desolation's Reach"
+      "Westering Lowlands",
+      "Wailing Hills"
     ]
   },
   "world_boss": {
-    "boss": "Ashava",
-    "id": 1797186600,
-    "nextTime": "2026-12-13T22:00:00.000Z",
-    "startTime": "2026-12-13T18:30:00.000Z",
+    "boss": "Wandering Death",
+    "id": 1797237000,
+    "nextTime": "2026-12-14T12:00:00.000Z",
+    "startTime": "2026-12-14T08:30:00.000Z",
     "zone": [
       {
-        "boss": "Ashava",
-        "id": "scosglen",
+        "boss": "Wandering Death",
+        "id": "fractured_peaks",
         "isWhisper": false,
-        "name": "Scosglen"
+        "name": "Fractured Peaks"
       },
       {
-        "boss": "Avarice",
-        "id": "skovos",
+        "boss": "Azmodan",
+        "id": "nahantu",
         "isWhisper": false,
-        "name": "Skovos"
+        "name": "Nahantu"
       }
     ]
   },
   "legion": {
-    "id": 1797178200,
-    "nextTime": "2026-12-13T16:35:00.000Z",
-    "startTime": "2026-12-13T16:10:00.000Z"
+    "id": 1797229200,
+    "nextTime": "2026-12-14T06:45:00.000Z",
+    "startTime": "2026-12-14T06:20:00.000Z"
   },
   "upcoming": {
     "world_boss": [
       {
-        "startTime": "2026-12-13T18:30:00.000Z",
-        "boss": "Ashava",
+        "startTime": "2026-12-14T08:30:00.000Z",
+        "boss": "Wandering Death",
         "zone": [
           {
-            "boss": "Ashava",
-            "id": "scosglen",
+            "boss": "Wandering Death",
+            "id": "fractured_peaks",
             "isWhisper": false,
-            "name": "Scosglen"
+            "name": "Fractured Peaks"
           },
           {
-            "boss": "Avarice",
-            "id": "skovos",
+            "boss": "Azmodan",
+            "id": "nahantu",
             "isWhisper": false,
-            "name": "Skovos"
+            "name": "Nahantu"
           }
         ]
       },
       {
-        "startTime": "2026-12-13T22:00:00.000Z"
+        "startTime": "2026-12-14T12:00:00.000Z"
       },
       {
-        "startTime": "2026-12-14T01:30:00.000Z"
+        "startTime": "2026-12-14T15:30:00.000Z"
       }
     ],
     "helltide": [
       {
-        "startTime": "2026-12-13T17:00:00.000Z"
+        "startTime": "2026-12-14T07:00:00.000Z"
       },
       {
-        "startTime": "2026-12-13T18:00:00.000Z"
+        "startTime": "2026-12-14T08:00:00.000Z"
       },
       {
-        "startTime": "2026-12-13T19:00:00.000Z"
+        "startTime": "2026-12-14T09:00:00.000Z"
       }
     ],
     "legion": [
       {
-        "startTime": "2026-12-13T16:10:00.000Z"
+        "startTime": "2026-12-14T06:20:00.000Z"
       },
       {
-        "startTime": "2026-12-13T16:35:00.000Z"
+        "startTime": "2026-12-14T06:45:00.000Z"
       },
       {
-        "startTime": "2026-12-13T17:00:00.000Z"
+        "startTime": "2026-12-14T07:10:00.000Z"
       }
     ]
   },
-  "fetchedAt": "2026-12-13T16:00:41.965Z"
+  "fetchedAt": "2026-12-14T06:14:56.478Z"
 }
