@@ -1,19 +1,19 @@
 {
   "helltide": {
-    "endTime": "2026-12-17T18:55:00.000Z",
-    "id": 1797530400,
-    "startTime": "2026-12-17T18:00:00.000Z",
-    "zone": "fractured_peaks",
+    "endTime": "2026-12-17T22:55:00.000Z",
+    "id": 1797544800,
+    "startTime": "2026-12-17T22:00:00.000Z",
+    "zone": "hawezar",
     "chests": [
-      "Western Ways",
-      "Kor Rohavan"
+      "Pilgrim's Cave",
+      "Plains of Attrition"
     ]
   },
   "world_boss": {
     "boss": "Avarice",
-    "id": 1797539400,
-    "nextTime": "2026-12-18T00:00:00.000Z",
-    "startTime": "2026-12-17T20:30:00.000Z",
+    "id": 1797552000,
+    "nextTime": "2026-12-18T03:30:00.000Z",
+    "startTime": "2026-12-18T00:00:00.000Z",
     "zone": [
       {
         "boss": "Avarice",
@@ -30,15 +30,14 @@
     ]
   },
   "legion": {
-    "id": 1797533700,
-    "nextTime": "2026-12-17T19:20:00.000Z",
-    "startTime": "2026-12-17T18:55:00.000Z",
-    "zoneWindow": true
+    "id": 1797547200,
+    "nextTime": "2026-12-17T23:05:00.000Z",
+    "startTime": "2026-12-17T22:40:00.000Z"
   },
   "upcoming": {
     "world_boss": [
       {
-        "startTime": "2026-12-17T20:30:00.000Z",
+        "startTime": "2026-12-18T00:00:00.000Z",
         "boss": "Avarice",
         "zone": [
           {
@@ -56,34 +55,34 @@
         ]
       },
       {
-        "startTime": "2026-12-18T00:00:00.000Z"
+        "startTime": "2026-12-18T03:30:00.000Z"
       },
       {
-        "startTime": "2026-12-18T03:30:00.000Z"
+        "startTime": "2026-12-18T07:00:00.000Z"
       }
     ],
     "helltide": [
       {
-        "startTime": "2026-12-17T19:00:00.000Z"
+        "startTime": "2026-12-17T23:00:00.000Z"
       },
       {
-        "startTime": "2026-12-17T20:00:00.000Z"
+        "startTime": "2026-12-18T00:00:00.000Z"
       },
       {
-        "startTime": "2026-12-17T21:00:00.000Z"
+        "startTime": "2026-12-18T01:00:00.000Z"
       }
     ],
     "legion": [
       {
-        "startTime": "2026-12-17T18:55:00.000Z"
+        "startTime": "2026-12-17T22:40:00.000Z"
       },
       {
-        "startTime": "2026-12-17T19:20:00.000Z"
+        "startTime": "2026-12-17T23:05:00.000Z"
       },
       {
-        "startTime": "2026-12-17T19:45:00.000Z"
+        "startTime": "2026-12-17T23:30:00.000Z"
       }
     ]
   },
-  "fetchedAt": "2026-12-17T18:48:53.678Z"
+  "fetchedAt": "2026-12-17T22:33:24.408Z"
 }
