@@ -1,90 +1,90 @@
 {
   "helltide": {
-    "endTime": "2026-12-21T03:55:00.000Z",
-    "id": 1797822000,
-    "startTime": "2026-12-21T03:00:00.000Z",
-    "zone": "scosglen",
+    "endTime": "2026-12-21T10:55:00.000Z",
+    "id": 1797847200,
+    "startTime": "2026-12-21T10:00:00.000Z",
+    "zone": "kehjistan",
     "chests": [
-      "Cursed Scarps",
-      "Túr Dúlra North"
+      "Forgotten Coastline (S)",
+      "Amber Sands",
+      "Scorching Dunes (E)"
     ]
   },
   "world_boss": {
-    "boss": "Avarice",
-    "id": 1797829200,
-    "nahantuBoss": "Avarice",
-    "nextTime": "2026-12-21T08:30:00.000Z",
-    "startTime": "2026-12-21T05:00:00.000Z",
+    "boss": "Ashava",
+    "id": 1797854400,
+    "nextTime": "2026-12-21T15:30:00.000Z",
+    "startTime": "2026-12-21T12:00:00.000Z",
     "zone": [
+      {
+        "boss": "Ashava",
+        "id": "scosglen",
+        "isWhisper": false,
+        "name": "Scosglen"
+      },
       {
         "boss": "Avarice",
         "id": "fractured_peaks",
         "isWhisper": false,
         "name": "Fractured Peaks"
-      },
-      {
-        "boss": "Avarice",
-        "id": "nahantu",
-        "isWhisper": false,
-        "name": "Nahantu"
       }
     ]
   },
   "legion": {
-    "id": 1797824700,
-    "nextTime": "2026-12-21T04:10:00.000Z",
-    "startTime": "2026-12-21T03:45:00.000Z",
+    "id": 1797851700,
+    "nextTime": "2026-12-21T11:40:00.000Z",
+    "startTime": "2026-12-21T11:15:00.000Z",
     "zoneWindow": true
   },
   "upcoming": {
     "world_boss": [
       {
-        "startTime": "2026-12-21T05:00:00.000Z",
-        "boss": "Avarice",
+        "startTime": "2026-12-21T12:00:00.000Z",
+        "boss": "Ashava",
         "zone": [
+          {
+            "boss": "Ashava",
+            "id": "scosglen",
+            "isWhisper": false,
+            "name": "Scosglen"
+          },
           {
             "boss": "Avarice",
             "id": "fractured_peaks",
             "isWhisper": false,
             "name": "Fractured Peaks"
-          },
-          {
-            "boss": "Avarice",
-            "id": "nahantu",
-            "isWhisper": false,
-            "name": "Nahantu"
           }
         ]
       },
       {
-        "startTime": "2026-12-21T08:30:00.000Z"
+        "startTime": "2026-12-21T15:30:00.000Z"
       },
       {
-        "startTime": "2026-12-21T12:00:00.000Z"
+        "startTime": "2026-12-21T19:00:00.000Z"
       }
     ],
     "helltide": [
       {
-        "startTime": "2026-12-21T04:00:00.000Z"
+        "startTime": "2026-12-21T11:00:00.000Z"
       },
       {
-        "startTime": "2026-12-21T05:00:00.000Z"
+        "startTime": "2026-12-21T12:00:00.000Z"
       },
       {
-        "startTime": "2026-12-21T06:00:00.000Z"
+        "startTime": "2026-12-21T13:00:00.000Z"
       }
     ],
     "legion": [
       {
-        "startTime": "2026-12-21T03:20:00.000Z"
+        "startTime": "2026-12-21T10:50:00.000Z"
       },
       {
-        "startTime": "2026-12-21T03:45:00.000Z"
+        "startTime": "2026-12-21T11:15:00.000Z"
       },
       {
-        "startTime": "2026-12-21T04:10:00.000Z"
+        "startTime": "2026-12-21T11:40:00.000Z"
       }
     ]
   },
-  "fetchedAt": "2026-12-21T03:21:23.609Z"
+  "fetchedAt": "2026-12-21T10:54:34.765Z"
 }
