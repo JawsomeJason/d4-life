@@ -1,88 +1,88 @@
 {
   "helltide": {
-    "endTime": "2026-12-30T22:55:00.000Z",
-    "id": 1798668000,
-    "startTime": "2026-12-30T22:00:00.000Z",
+    "endTime": "2026-12-31T03:55:00.000Z",
+    "id": 1798686000,
+    "startTime": "2026-12-31T03:00:00.000Z",
     "zone": "scosglen",
     "chests": [
-      "Westering Lowlands",
-      "Wailing Hills"
+      "Cursed Scarps",
+      "Túr Dúlra North"
     ]
   },
   "world_boss": {
-    "boss": "Avarice",
-    "id": 1798673400,
-    "nextTime": "2026-12-31T03:00:00.000Z",
-    "startTime": "2026-12-30T23:30:00.000Z",
+    "boss": "Ashava",
+    "id": 1798698600,
+    "nextTime": "2026-12-31T10:00:00.000Z",
+    "startTime": "2026-12-31T06:30:00.000Z",
     "zone": [
       {
-        "boss": "Avarice",
+        "boss": "Ashava",
         "id": "scosglen",
         "isWhisper": false,
         "name": "Scosglen"
       },
       {
-        "boss": "Azmodan",
-        "id": "scosglen",
+        "boss": "Avarice",
+        "id": "fractured_peaks",
         "isWhisper": false,
-        "name": "Scosglen"
+        "name": "Fractured Peaks"
       }
     ]
   },
   "legion": {
-    "id": 1798672200,
-    "nextTime": "2026-12-30T23:35:00.000Z",
-    "startTime": "2026-12-30T23:10:00.000Z"
+    "id": 1798687200,
+    "nextTime": "2026-12-31T03:45:00.000Z",
+    "startTime": "2026-12-31T03:20:00.000Z"
   },
   "upcoming": {
     "world_boss": [
       {
-        "startTime": "2026-12-30T23:30:00.000Z",
-        "boss": "Avarice",
+        "startTime": "2026-12-31T03:00:00.000Z"
+      },
+      {
+        "startTime": "2026-12-31T06:30:00.000Z",
+        "boss": "Ashava",
         "zone": [
           {
-            "boss": "Avarice",
+            "boss": "Ashava",
             "id": "scosglen",
             "isWhisper": false,
             "name": "Scosglen"
           },
           {
-            "boss": "Azmodan",
-            "id": "scosglen",
+            "boss": "Avarice",
+            "id": "fractured_peaks",
             "isWhisper": false,
-            "name": "Scosglen"
+            "name": "Fractured Peaks"
           }
         ]
       },
       {
-        "startTime": "2026-12-31T03:00:00.000Z"
-      },
-      {
-        "startTime": "2026-12-31T06:30:00.000Z"
+        "startTime": "2026-12-31T10:00:00.000Z"
       }
     ],
     "helltide": [
       {
-        "startTime": "2026-12-30T23:00:00.000Z"
+        "startTime": "2026-12-31T04:00:00.000Z"
       },
       {
-        "startTime": "2026-12-31T00:00:00.000Z"
+        "startTime": "2026-12-31T05:00:00.000Z"
       },
       {
-        "startTime": "2026-12-31T01:00:00.000Z"
+        "startTime": "2026-12-31T06:00:00.000Z"
       }
     ],
     "legion": [
       {
-        "startTime": "2026-12-30T22:45:00.000Z"
+        "startTime": "2026-12-31T03:20:00.000Z"
       },
       {
-        "startTime": "2026-12-30T23:10:00.000Z"
+        "startTime": "2026-12-31T03:45:00.000Z"
       },
       {
-        "startTime": "2026-12-30T23:35:00.000Z"
+        "startTime": "2026-12-31T04:10:00.000Z"
       }
     ]
   },
-  "fetchedAt": "2026-12-30T22:49:22.052Z"
+  "fetchedAt": "2026-12-31T03:08:19.571Z"
 }
