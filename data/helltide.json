@@ -1,26 +1,25 @@
 {
   "helltide": {
-    "endTime": "2027-01-01T04:55:00.000Z",
-    "id": 1798776000,
-    "startTime": "2027-01-01T04:00:00.000Z",
-    "zone": "scosglen",
+    "endTime": "2027-01-01T12:55:00.000Z",
+    "id": 1798804800,
+    "startTime": "2027-01-01T12:00:00.000Z",
+    "zone": "hawezar",
     "chests": [
-      "Fothrach Castle",
-      "The Dead Barks"
+      "Pilgrim's Cave",
+      "Plains of Attrition"
     ]
   },
   "world_boss": {
-    "boss": "Ashava",
-    "id": 1798786800,
-    "nahantuBoss": "Avarice",
-    "nextTime": "2027-01-01T10:30:00.000Z",
-    "startTime": "2027-01-01T07:00:00.000Z",
+    "boss": "Azmodan",
+    "id": 1798812000,
+    "nextTime": "2027-01-01T17:30:00.000Z",
+    "startTime": "2027-01-01T14:00:00.000Z",
     "zone": [
       {
-        "boss": "Ashava",
-        "id": "scosglen",
+        "boss": "Azmodan",
+        "id": "fractured_peaks",
         "isWhisper": false,
-        "name": "Scosglen"
+        "name": "Fractured Peaks"
       },
       {
         "boss": "Avarice",
@@ -31,22 +30,22 @@
     ]
   },
   "legion": {
-    "id": 1798775700,
-    "nextTime": "2027-01-01T04:20:00.000Z",
-    "startTime": "2027-01-01T03:55:00.000Z",
+    "id": 1798805700,
+    "nextTime": "2027-01-01T12:40:00.000Z",
+    "startTime": "2027-01-01T12:15:00.000Z",
     "zoneWindow": true
   },
   "upcoming": {
     "world_boss": [
       {
-        "startTime": "2027-01-01T07:00:00.000Z",
-        "boss": "Ashava",
+        "startTime": "2027-01-01T14:00:00.000Z",
+        "boss": "Azmodan",
         "zone": [
           {
-            "boss": "Ashava",
-            "id": "scosglen",
+            "boss": "Azmodan",
+            "id": "fractured_peaks",
             "isWhisper": false,
-            "name": "Scosglen"
+            "name": "Fractured Peaks"
           },
           {
             "boss": "Avarice",
@@ -57,34 +56,34 @@
         ]
       },
       {
-        "startTime": "2027-01-01T10:30:00.000Z"
+        "startTime": "2027-01-01T17:30:00.000Z"
+      },
+      {
+        "startTime": "2027-01-01T21:00:00.000Z"
+      }
+    ],
+    "helltide": [
+      {
+        "startTime": "2027-01-01T12:00:00.000Z"
+      },
+      {
+        "startTime": "2027-01-01T13:00:00.000Z"
       },
       {
         "startTime": "2027-01-01T14:00:00.000Z"
       }
     ],
-    "helltide": [
-      {
-        "startTime": "2027-01-01T04:00:00.000Z"
-      },
-      {
-        "startTime": "2027-01-01T05:00:00.000Z"
-      },
-      {
-        "startTime": "2027-01-01T06:00:00.000Z"
-      }
-    ],
     "legion": [
       {
-        "startTime": "2027-01-01T03:55:00.000Z"
+        "startTime": "2027-01-01T12:15:00.000Z"
       },
       {
-        "startTime": "2027-01-01T04:20:00.000Z"
+        "startTime": "2027-01-01T12:40:00.000Z"
       },
       {
-        "startTime": "2027-01-01T04:45:00.000Z"
+        "startTime": "2027-01-01T13:05:00.000Z"
       }
     ]
   },
-  "fetchedAt": "2027-01-01T03:55:18.678Z"
+  "fetchedAt": "2027-01-01T11:59:29.429Z"
 }
